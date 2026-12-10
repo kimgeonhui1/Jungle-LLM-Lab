@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-label="그리디 생성 흐름: 입력 토큰 Every effort moves가 모델을 거쳐 50,257개 확률이 되고, 가장 높은 확률의 토큰 you를 골라 입력 뒤에 이어 붙여 반복한다">
+  <defs>
+    <linearGradient id="modelStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#f2c94c"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f2c94c"/>
+    </marker>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'D2Coding', 'Consolas', 'Menlo', monospace; }
+    .step { font-size: 14px; fill: #8b949e; font-weight: 600; }
+    .tok { font-size: 17px; fill: #cfe3ff; }
+    .plabel { font-size: 12px; fill: #c9d1d9; }
+    .pval { font-size: 11px; fill: #8b949e; }
+  </style>
+
+  <!-- 배경 카드 -->
+  <rect x="0.5" y="0.5" width="999" height="379" rx="18" fill="#0f141b" stroke="#2a313c"/>
+
+  <!-- 단계 제목 -->
+  <text class="sans step" x="135" y="58" text-anchor="middle">① 입력 토큰</text>
+  <text class="sans step" x="390" y="58" text-anchor="middle">② 모델</text>
+  <text class="sans step" x="665" y="58" text-anchor="middle">③ 다음 토큰 확률 (50,257칸)</text>
+  <text class="sans step" x="900" y="58" text-anchor="middle">④ 다음 토큰</text>
+
+  <!-- ① 입력 토큰 -->
+  <g>
+    <rect x="60" y="82" width="150" height="38" rx="8" fill="#16243a" stroke="#3b82f6"/>
+    <text class="mono tok" x="135" y="107" text-anchor="middle">Every</text>
+    <rect x="60" y="130" width="150" height="38" rx="8" fill="#16243a" stroke="#3b82f6"/>
+    <text class="mono tok" x="135" y="155" text-anchor="middle">effort</text>
+    <rect x="60" y="178" width="150" height="38" rx="8" fill="#16243a" stroke="#3b82f6"/>
+    <text class="mono tok" x="135" y="203" text-anchor="middle">moves</text>
+    <!-- 다음 반복에서 붙는 토큰 -->
+    <rect x="60" y="246" width="150" height="38" rx="8" fill="none" stroke="#f2c94c" stroke-dasharray="5 4"/>
+    <text class="mono" x="135" y="271" text-anchor="middle" font-size="17" fill="#f2c94c">+ you</text>
+  </g>
+
+  <line x1="218" y1="149" x2="280" y2="149" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ② 모델 -->
+  <g>
+    <rect x="290" y="82" width="200" height="134" rx="14" fill="#161b22" stroke="url(#modelStroke)" stroke-width="2"/>
+    <text class="sans" x="390" y="112" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">GPT 모델</text>
+    <!-- 숫자 표 아이콘 -->
+    <g>
+      <rect x="338" y="126" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.9"/>
+      <rect x="356" y="126" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.35"/>
+      <rect x="374" y="126" width="14" height="14" rx="2" fill="#f2c94c" opacity="0.7"/>
+      <rect x="392" y="126" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.6"/>
+      <rect x="410" y="126" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.25"/>
+      <rect x="428" y="126" width="14" height="14" rx="2" fill="#f2c94c" opacity="0.4"/>
+      <rect x="338" y="144" width="14" height="14" rx="2" fill="#f2c94c" opacity="0.5"/>
+      <rect x="356" y="144" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.8"/>
+      <rect x="374" y="144" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.3"/>
+      <rect x="392" y="144" width="14" height="14" rx="2" fill="#f2c94c" opacity="0.85"/>
+      <rect x="410" y="144" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.55"/>
+      <rect x="428" y="144" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.9"/>
+      <rect x="338" y="162" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.4"/>
+      <rect x="356" y="162" width="14" height="14" rx="2" fill="#f2c94c" opacity="0.6"/>
+      <rect x="374" y="162" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.75"/>
+      <rect x="392" y="162" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.3"/>
+      <rect x="410" y="162" width="14" height="14" rx="2" fill="#f2c94c" opacity="0.45"/>
+      <rect x="428" y="162" width="14" height="14" rx="2" fill="#3b82f6" opacity="0.6"/>
+    </g>
+    <text class="sans" x="390" y="204" text-anchor="middle" font-size="13" fill="#8b949e">숫자 표 × 벡터 반복</text>
+  </g>
+
+  <line x1="498" y1="149" x2="540" y2="149" stroke="#8b949e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ③ 확률 -->
+  <g>
+    <rect x="550" y="82" width="230" height="134" rx="14" fill="#161b22" stroke="#2a313c"/>
+
+    <text class="mono plabel" x="660" y="104" text-anchor="end">!</text>
+    <rect x="668" y="95" width="3" height="11" rx="1.5" fill="#3b82f6"/>
+    <text class="mono pval" x="677" y="104">0.0001</text>
+
+    <text class="mono plabel" x="660" y="124" text-anchor="end">"</text>
+    <rect x="668" y="115" width="3" height="11" rx="1.5" fill="#3b82f6"/>
+    <text class="mono pval" x="677" y="124">0.0002</text>
+
+    <text class="mono plabel" x="660" y="143" text-anchor="end">⋮</text>
+
+    <rect x="556" y="150" width="218" height="22" rx="5" fill="#f2c94c" opacity="0.12"/>
+    <text class="mono" x="660" y="166" text-anchor="end" font-size="13" font-weight="700" fill="#f2c94c">you</text>
+    <rect x="668" y="155" width="70" height="12" rx="2" fill="#f2c94c"/>
+    <text class="mono" x="744" y="166" font-size="12" font-weight="700" fill="#f2c94c">0.21</text>
+
+    <text class="mono plabel" x="660" y="187" text-anchor="end">⋮</text>
+
+    <text class="mono plabel" x="660" y="206" text-anchor="end" font-size="11">&lt;|endoftext|&gt;</text>
+    <rect x="668" y="197" width="3" height="11" rx="1.5" fill="#3b82f6"/>
+    <text class="mono pval" x="677" y="206">0.0003</text>
+  </g>
+
+  <line x1="786" y1="150" x2="840" y2="150" stroke="#f2c94c" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <text class="mono" x="813" y="140" text-anchor="middle" font-size="12" fill="#f2c94c">argmax</text>
+
+  <!-- ④ 다음 토큰 -->
+  <rect x="850" y="128" width="100" height="44" rx="10" fill="#f2c94c"/>
+  <text class="mono" x="900" y="157" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">you</text>
+  <text class="sans" x="900" y="194" text-anchor="middle" font-size="12" fill="#8b949e">가장 높은 칸</text>
+
+  <!-- 반복 화살표 -->
+  <path d="M900,206 V320 H135 V292" fill="none" stroke="#f2c94c" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowAmber)"/>
+  <text class="sans" x="517" y="348" text-anchor="middle" font-size="14" fill="#c9d1d9">고른 토큰을 입력 뒤에 이어 붙여 다시 계산 → 문장이 완성될 때까지 반복</text>
+</svg>
